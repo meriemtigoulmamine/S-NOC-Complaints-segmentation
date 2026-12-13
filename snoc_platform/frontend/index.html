@@ -1,0 +1,22 @@
+<!doctype html>
+<!-- SPA entry point of the SNOC dashboard. Vite injects the built assets
+     here at build time; the app mounts into #root via /src/main.tsx. -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Brand favicon served from the public folder. -->
+    <link rel="icon" type="image/png" href="/agent-logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Poppins font (webfont) used as the primary UI typeface. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>SNOC Platform</title>
+  </head>
+  <body>
+    <!-- React mounts the whole application here. -->
+    <div id="root"></div>
+    <!-- Vite dev/build entry: loads the TypeScript app. -->
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

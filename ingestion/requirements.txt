@@ -1,0 +1,10 @@
+# PostgreSQL driver (binary wheel — no C compiler needed).
+psycopg2-binary>=2.9
+# Web framework for the /ingest and /health endpoints.
+fastapi>=0.110
+# ASGI server used by ingestion.api.run_api().
+uvicorn>=0.29
+# Pydantic v2 for request/response models (EmailIngest, IngestResponse, ...).
+pydantic>=2.0
+# Loads .env from the project root (see ingestion/config.py).
+python-dotenv>=1.0

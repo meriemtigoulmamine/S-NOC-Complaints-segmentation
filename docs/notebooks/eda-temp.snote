@@ -1,0 +1,500 @@
+﻿{
+  "paragraphs": [
+    {
+      "user": "admin",
+      "progress": 0,
+      "config": {
+        "tableHide": false,
+        "editorSetting": {
+          "language": "markdown",
+          "editOnDblClick": true,
+          "completionKey": "TAB",
+          "completionSupport": false
+        },
+        "colWidth": 12,
+        "editorMode": "ace/mode/markdown",
+        "fontSize": 16,
+        "editorHide": true,
+        "results": {},
+        "enabled": true
+      },
+      "settings": {
+        "params": {},
+        "forms": {}
+      },
+      "apps": [],
+      "runtimeInfos": {},
+      "progressUpdateIntervalMs": 500,
+      "jobName": "paragraph_1756154733871_1596451808",
+      "id": "paragraph_1756154733871_1596451808",
+      "dateCreated": "2025-08-25T20:45:33+0000",
+      "status": "FINISHED",
+      "focus": true,
+      "$$hashKey": "object:2859",
+      "text": "%md\n\n<h2 align=\"center\"><u>Data Science Immersion Program 3</u></h2>\n<h3 align=\"center\">Exploratory Data Analysis Report</h3>",
+      "dateUpdated": "2025-08-25T20:49:24+0000",
+      "dateFinished": "2025-08-25T20:49:24+0000",
+      "dateStarted": "2025-08-25T20:49:24+0000",
+      "results": {
+        "code": "SUCCESS",
+        "msg": [
+          {
+            "type": "HTML",
+            "data": "<div class=\"markdown-body\">\n<h2 align=\"center\"><u>Data Science Immersion Program 3</u></h2>\n<h3 align=\"center\">Exploratory Data Analysis Report</h3>\n\n</div>"
+          }
+        ]
+      }
+    },
+    {
+      "text": "%md\n\n### Team Name: ……………………………………….\n### Use Case Title: ……………………………………….\n### Date: ……………………………………….\n",
+      "user": "admin",
+      "dateUpdated": "2025-08-25T20:49:46+0000",
+      "progress": 0,
+      "config": {
+        "tableHide": false,
+        "editorSetting": {
+          "language": "markdown",
+          "editOnDblClick": true,
+          "completionKey": "TAB",
+          "completionSupport": false
+        },
+        "colWidth": 12,
+        "editorMode": "ace/mode/markdown",
+        "fontSize": 16,
+        "editorHide": true,
+        "results": {},
+        "enabled": true
+      },
+      "settings": {
+        "params": {},
+        "forms": {}
+      },
+      "apps": [],
+      "runtimeInfos": {},
+      "progressUpdateIntervalMs": 500,
+      "jobName": "paragraph_1756154874524_1427978654",
+      "id": "paragraph_1756154874524_1427978654",
+      "dateCreated": "2025-08-25T20:47:54+0000",
+      "status": "FINISHED",
+      "focus": true,
+      "$$hashKey": "object:2939",
+      "dateFinished": "2025-08-25T20:49:46+0000",
+      "dateStarted": "2025-08-25T20:49:46+0000",
+      "results": {
+        "code": "SUCCESS",
+        "msg": [
+          {
+            "type": "HTML",
+            "data": "<div class=\"markdown-body\">\n<h3>Team Name: ……………………………………….</h3>\n<h3>Use Case Title: ……………………………………….</h3>\n<h3>Date: ……………………………………….</h3>\n\n</div>"
+          }
+        ]
+      }
+    },
+    {
+      "text": "%md\n\n## 🔍 Exploration for Understanding  \n\n----",
+      "user": "admin",
+      "dateUpdated": "2025-08-25T20:51:21+0000",
+      "progress": 0,
+      "config": {
+        "tableHide": false,
+        "editorSetting": {
+          "language": "markdown",
+          "editOnDblClick": true,
+          "completionKey": "TAB",
+          "completionSupport": false
+        },
+        "colWidth": 12,
+        "editorMode": "ace/mode/markdown",
+        "fontSize": 16,
+        "editorHide": true,
+        "results": {},
+        "enabled": true
+      },
+      "settings": {
+        "params": {},
+        "forms": {}
+      },
+      "apps": [],
+      "runtimeInfos": {},
+      "progressUpdateIntervalMs": 500,
+      "jobName": "paragraph_1756154986421_1570469515",
+      "id": "paragraph_1756154986421_1570469515",
+      "dateCreated": "2025-08-25T20:49:46+0000",
+      "status": "FINISHED",
+      "focus": true,
+      "$$hashKey": "object:3083",
+      "dateFinished": "2025-08-25T20:51:21+0000",
+      "dateStarted": "2025-08-25T20:51:21+0000",
+      "results": {
+        "code": "SUCCESS",
+        "msg": [
+          {
+            "type": "HTML",
+            "data": "<div class=\"markdown-body\">\n<h2>🔍 Exploration for Understanding</h2>\n<hr />\n\n</div>"
+          }
+        ]
+      }
+    },
+    {
+      "text": "%md\n\n### 1.1 💼 Business Understanding  \n- **Summarize:** Provide a clear overview of the **business context** and the **use case goals**.  \n- **Discoveries:** Document any **new goals or objectives** identified during the exploration phase.  ",
+      "user": "admin",
+      "dateUpdated": "2025-08-25T20:51:25+0000",
+      "progress": 0,
+      "config": {
+        "tableHide": false,
+        "editorSetting": {
+          "language": "markdown",
+          "editOnDblClick": true,
+          "completionKey": "TAB",
+          "completionSupport": false
+        },
+        "colWidth": 12,
+        "editorMode": "ace/mode/markdown",
+        "fontSize": 16,
+        "editorHide": true,
+        "results": {},
+        "enabled": true
+      },
+      "settings": {
+        "params": {},
+        "forms": {}
+      },
+      "apps": [],
+      "runtimeInfos": {},
+      "progressUpdateIntervalMs": 500,
+      "jobName": "paragraph_1756155081956_1773916463",
+      "id": "paragraph_1756155081956_1773916463",
+      "dateCreated": "2025-08-25T20:51:21+0000",
+      "status": "FINISHED",
+      "focus": true,
+      "$$hashKey": "object:3280",
+      "dateFinished": "2025-08-25T20:51:25+0000",
+      "dateStarted": "2025-08-25T20:51:25+0000",
+      "results": {
+        "code": "SUCCESS",
+        "msg": [
+          {
+            "type": "HTML",
+            "data": "<div class=\"markdown-body\">\n<h3>1.1 💼 Business Understanding</h3>\n<ul>\n<li><strong>Summarize:</strong> Provide a clear overview of the <strong>business context</strong> and the <strong>use case goals</strong>.</li>\n<li><strong>Discoveries:</strong> Document any <strong>new goals or objectives</strong> identified during the exploration phase.</li>\n</ul>\n\n</div>"
+          }
+        ]
+      }
+    },
+    {
+      "text": "%md\n\n### 1.2 📊 Data Understanding  \n\n- **Alignment Check:**  \n  Does the dataset align with the **business understanding**?  \n  ➡️ [Yes/No] – *Explain why*  \n\n- **Sufficiency Check:**  \n  Is the data sufficient to **meet the objectives**?  \n  ➡️ [Yes/No] – *Explain why*  \n\n- **Documentation:**  \n  📎 Attach or link any **supporting documentation** created for this step  \n",
+      "user": "admin",
+      "dateUpdated": "2025-08-25T20:51:39+0000",
+      "progress": 0,
+      "config": {
+        "tableHide": false,
+        "editorSetting": {
+          "language": "markdown",
+          "editOnDblClick": true,
+          "completionKey": "TAB",
+          "completionSupport": false
+        },
+        "colWidth": 12,
+        "editorMode": "ace/mode/markdown",
+        "fontSize": 16,
+        "editorHide": true,
+        "results": {},
+        "enabled": true
+      },
+      "settings": {
+        "params": {},
+        "forms": {}
+      },
+      "apps": [],
+      "runtimeInfos": {},
+      "progressUpdateIntervalMs": 500,
+      "jobName": "paragraph_1756155036781_1203848391",
+      "id": "paragraph_1756155036781_1203848391",
+      "dateCreated": "2025-08-25T20:50:36+0000",
+      "status": "FINISHED",
+      "focus": true,
+      "$$hashKey": "object:3176",
+      "dateFinished": "2025-08-25T20:51:39+0000",
+      "dateStarted": "2025-08-25T20:51:39+0000",
+      "results": {
+        "code": "SUCCESS",
+        "msg": [
+          {
+            "type": "HTML",
+            "data": "<div class=\"markdown-body\">\n<h3>1.2 📊 Data Understanding</h3>\n<ul>\n<li>\n<p><strong>Alignment Check:</strong><br />\nDoes the dataset align with the <strong>business understanding</strong>?<br />\n➡️ [Yes/No] – <em>Explain why</em></p>\n</li>\n<li>\n<p><strong>Sufficiency Check:</strong><br />\nIs the data sufficient to <strong>meet the objectives</strong>?<br />\n➡️ [Yes/No] – <em>Explain why</em></p>\n</li>\n<li>\n<p><strong>Documentation:</strong><br />\n📎 Attach or link any <strong>supporting documentation</strong> created for this step</p>\n</li>\n</ul>\n\n</div>"
+          }
+        ]
+      }
+    },
+    {
+      "text": "%md\n----",
+      "user": "admin",
+      "dateUpdated": "2025-08-25T20:52:08+0000",
+      "progress": 0,
+      "config": {
+        "tableHide": false,
+        "editorSetting": {
+          "language": "markdown",
+          "editOnDblClick": true,
+          "completionKey": "TAB",
+          "completionSupport": false
+        },
+        "colWidth": 12,
+        "editorMode": "ace/mode/markdown",
+        "fontSize": 16,
+        "editorHide": true,
+        "results": {},
+        "enabled": true
+      },
+      "settings": {
+        "params": {},
+        "forms": {}
+      },
+      "apps": [],
+      "runtimeInfos": {},
+      "progressUpdateIntervalMs": 500,
+      "jobName": "paragraph_1756155126723_428137082",
+      "id": "paragraph_1756155126723_428137082",
+      "dateCreated": "2025-08-25T20:52:06+0000",
+      "status": "FINISHED",
+      "focus": true,
+      "$$hashKey": "object:3564",
+      "dateFinished": "2025-08-25T20:52:08+0000",
+      "dateStarted": "2025-08-25T20:52:08+0000",
+      "results": {
+        "code": "SUCCESS",
+        "msg": [
+          {
+            "type": "HTML",
+            "data": "<div class=\"markdown-body\">\n<hr />\n\n</div>"
+          }
+        ]
+      }
+    },
+    {
+      "text": "%md\n\n\n## 2. 🚨 Anomaly Detection  \n\n- **Anomalies Identified:**  \n  List and briefly describe anomalies detected in the dataset.  \n\n- **Data Quality Indicators:**  \n  Explain how these anomalies point to **potential data quality issues**  \n  *(e.g., missing values, outliers, inconsistencies).*  \n\n- **Illustrations:**  \n  📊 Include **examples or visuals** (tables, charts) to showcase the anomalies.  \n\n- **Mitigation Steps:**  \n  Document potential **actions or strategies** to address these anomalies (if applicable).  ",
+      "user": "admin",
+      "dateUpdated": "2025-08-25T20:52:03+0000",
+      "progress": 0,
+      "config": {
+        "tableHide": false,
+        "editorSetting": {
+          "language": "markdown",
+          "editOnDblClick": true,
+          "completionKey": "TAB",
+          "completionSupport": false
+        },
+        "colWidth": 12,
+        "editorMode": "ace/mode/markdown",
+        "fontSize": 16,
+        "editorHide": true,
+        "results": {},
+        "enabled": true
+      },
+      "settings": {
+        "params": {},
+        "forms": {}
+      },
+      "apps": [],
+      "runtimeInfos": {},
+      "progressUpdateIntervalMs": 500,
+      "jobName": "paragraph_1756155087242_2138878595",
+      "id": "paragraph_1756155087242_2138878595",
+      "dateCreated": "2025-08-25T20:51:27+0000",
+      "status": "FINISHED",
+      "focus": true,
+      "$$hashKey": "object:3373",
+      "dateFinished": "2025-08-25T20:52:03+0000",
+      "dateStarted": "2025-08-25T20:52:03+0000",
+      "results": {
+        "code": "SUCCESS",
+        "msg": [
+          {
+            "type": "HTML",
+            "data": "<div class=\"markdown-body\">\n<h2>2. 🚨 Anomaly Detection</h2>\n<ul>\n<li>\n<p><strong>Anomalies Identified:</strong><br />\nList and briefly describe anomalies detected in the dataset.</p>\n</li>\n<li>\n<p><strong>Data Quality Indicators:</strong><br />\nExplain how these anomalies point to <strong>potential data quality issues</strong><br />\n<em>(e.g., missing values, outliers, inconsistencies).</em></p>\n</li>\n<li>\n<p><strong>Illustrations:</strong><br />\n📊 Include <strong>examples or visuals</strong> (tables, charts) to showcase the anomalies.</p>\n</li>\n<li>\n<p><strong>Mitigation Steps:</strong><br />\nDocument potential <strong>actions or strategies</strong> to address these anomalies (if applicable).</p>\n</li>\n</ul>\n\n</div>"
+          }
+        ]
+      }
+    },
+    {
+      "text": "%md\n----",
+      "user": "admin",
+      "dateUpdated": "2025-08-25T20:52:38+0000",
+      "progress": 0,
+      "config": {
+        "tableHide": false,
+        "editorSetting": {
+          "language": "markdown",
+          "editOnDblClick": true,
+          "completionKey": "TAB",
+          "completionSupport": false
+        },
+        "colWidth": 12,
+        "editorMode": "ace/mode/markdown",
+        "fontSize": 16,
+        "editorHide": true,
+        "results": {},
+        "enabled": true
+      },
+      "settings": {
+        "params": {},
+        "forms": {}
+      },
+      "apps": [],
+      "runtimeInfos": {},
+      "progressUpdateIntervalMs": 500,
+      "jobName": "paragraph_1756155156397_539590708",
+      "id": "paragraph_1756155156397_539590708",
+      "dateCreated": "2025-08-25T20:52:36+0000",
+      "status": "FINISHED",
+      "focus": true,
+      "$$hashKey": "object:3651",
+      "dateFinished": "2025-08-25T20:52:38+0000",
+      "dateStarted": "2025-08-25T20:52:38+0000",
+      "results": {
+        "code": "SUCCESS",
+        "msg": [
+          {
+            "type": "HTML",
+            "data": "<div class=\"markdown-body\">\n<hr />\n\n</div>"
+          }
+        ]
+      }
+    },
+    {
+      "text": "%md\n## 3. ✏️ The Sketch  \n\n- **Solution Description:**  \n  Summarize the **approach** your team will take to address the use case.  \n\n- **Architecture:**  \n  🏗️ Provide a **diagram** or an outline of the proposed architecture.  \n\n- **Justification:**  \n  Explain **why this approach is appropriate** for the use case.  \n\n- **Assumptions & Limitations:**  \n  Highlight any **assumptions** made or **limitations** identified.  ",
+      "user": "admin",
+      "dateUpdated": "2025-08-25T20:53:49+0000",
+      "progress": 0,
+      "config": {
+        "tableHide": false,
+        "editorSetting": {
+          "language": "markdown",
+          "editOnDblClick": true,
+          "completionKey": "TAB",
+          "completionSupport": false
+        },
+        "colWidth": 12,
+        "editorMode": "ace/mode/markdown",
+        "fontSize": 16,
+        "editorHide": true,
+        "results": {},
+        "enabled": true
+      },
+      "settings": {
+        "params": {},
+        "forms": {}
+      },
+      "apps": [],
+      "runtimeInfos": {},
+      "progressUpdateIntervalMs": 500,
+      "jobName": "paragraph_1756155123562_730388788",
+      "id": "paragraph_1756155123562_730388788",
+      "dateCreated": "2025-08-25T20:52:03+0000",
+      "status": "FINISHED",
+      "focus": true,
+      "$$hashKey": "object:3483",
+      "dateFinished": "2025-08-25T20:53:49+0000",
+      "dateStarted": "2025-08-25T20:53:49+0000",
+      "results": {
+        "code": "SUCCESS",
+        "msg": [
+          {
+            "type": "HTML",
+            "data": "<div class=\"markdown-body\">\n<h2>3. ✏️ The Sketch</h2>\n<ul>\n<li>\n<p><strong>Solution Description:</strong><br />\nSummarize the <strong>approach</strong> your team will take to address the use case.</p>\n</li>\n<li>\n<p><strong>Architecture:</strong><br />\n🏗️ Provide a <strong>diagram</strong> or an outline of the proposed architecture.</p>\n</li>\n<li>\n<p><strong>Justification:</strong><br />\nExplain <strong>why this approach is appropriate</strong> for the use case.</p>\n</li>\n<li>\n<p><strong>Assumptions &amp; Limitations:</strong><br />\nHighlight any <strong>assumptions</strong> made or <strong>limitations</strong> identified.</p>\n</li>\n</ul>\n\n</div>"
+          }
+        ]
+      }
+    },
+    {
+      "text": "%md\n\n<h3 align=\"center\"> Happy Coding!</h3>",
+      "user": "admin",
+      "dateUpdated": "2025-08-25T20:53:10+0000",
+      "progress": 0,
+      "config": {
+        "tableHide": false,
+        "editorSetting": {
+          "language": "markdown",
+          "editOnDblClick": true,
+          "completionKey": "TAB",
+          "completionSupport": false
+        },
+        "colWidth": 12,
+        "editorMode": "ace/mode/markdown",
+        "fontSize": 16,
+        "editorHide": true,
+        "results": {},
+        "enabled": true
+      },
+      "settings": {
+        "params": {},
+        "forms": {}
+      },
+      "apps": [],
+      "runtimeInfos": {},
+      "progressUpdateIntervalMs": 500,
+      "jobName": "paragraph_1756155161658_1518388266",
+      "id": "paragraph_1756155161658_1518388266",
+      "dateCreated": "2025-08-25T20:52:41+0000",
+      "status": "FINISHED",
+      "focus": true,
+      "$$hashKey": "object:3744",
+      "dateFinished": "2025-08-25T20:53:10+0000",
+      "dateStarted": "2025-08-25T20:53:10+0000",
+      "results": {
+        "code": "SUCCESS",
+        "msg": [
+          {
+            "type": "HTML",
+            "data": "<div class=\"markdown-body\">\n<h3 align=\"center\"> Happy Coding!</h3>\n\n</div>"
+          }
+        ]
+      }
+    },
+    {
+      "text": "",
+      "user": "admin",
+      "dateUpdated": "2025-08-25T20:53:22+0000",
+      "progress": 0,
+      "config": {
+        "editorSetting": {
+          "language": "scala",
+          "editOnDblClick": false,
+          "completionKey": "TAB",
+          "completionSupport": true
+        },
+        "colWidth": 12,
+        "editorMode": "ace/mode/scala",
+        "fontSize": 16,
+        "results": {},
+        "enabled": true
+      },
+      "settings": {
+        "params": {},
+        "forms": {}
+      },
+      "apps": [],
+      "runtimeInfos": {},
+      "progressUpdateIntervalMs": 500,
+      "jobName": "paragraph_1756155190501_665949490",
+      "id": "paragraph_1756155190501_665949490",
+      "dateCreated": "2025-08-25T20:53:10+0000",
+      "status": "READY",
+      "focus": true,
+      "$$hashKey": "object:3831"
+    }
+  ],
+  "name": "EDA Report Template",
+  "id": "2M67DJJAQ",
+  "defaultInterpreterGroup": "spark",
+  "version": "0.9.1",
+  "noteParams": {},
+  "noteForms": {},
+  "angularObjects": {},
+  "config": {
+    "isSkeyenoteNotebookCronEnable": true,
+    "looknfeel": "default",
+    "personalizedMode": "false"
+  },
+  "info": {},
+  "path": "/DSIP3/EDA/EDA Report Template"
+}

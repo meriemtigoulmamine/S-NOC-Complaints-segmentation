@@ -1,0 +1,70 @@
+services:
+  # Combined ingestion + workflow container (root Dockerfile, supervisord).
+  snoc-agent:
+    image: noobman23/snoc-agent:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: snoc-agent
+    # Env file path is overridable via ENV_FILE (defaults to .env.prod).
+    env_file: ${ENV_FILE:-.env.prod}
+    environment:
+      # Override the backend URL so the workflow reaches the compose service by name.
+      SNOC_BASE_URL: http://snoc-backend:8080
+    ports:
+      # Host 13098 -> container 8000 (ingestion API).
+      - "13098:8000"
+    volumes:
+      # Share runtime logs with the host for inspection.
+      - ./logs:/app/logs
+    depends_on:
+      # Start only once snoc-backend has started.
+      snoc-backend:
+        condition: service_started
+    networks:
+      - snoc-network
+    # Restart automatically unless explicitly stopped.
+    restart: unless-stopped
+
+  # Mock SNOC business platform (FastAPI + SQLAlchemy; port 8080).
+  snoc-backend:
+    image: noobman23/snoc-backend:latest
+    build:
+      context: .
+      dockerfile: snoc_platform/backend/Dockerfile
+    container_name: snoc-backend
+    env_file: ${ENV_FILE:-.env.prod}
+    volumes:
+      - ./logs:/logs
+    ports:
+      # Host 13099 -> container 8080 (SNOC mock API).
+      - "13099:8080"
+    networks:
+      - snoc-network
+    restart: unless-stopped
+
+  # React dashboard served by nginx (port 80 inside the container).
+  snoc-frontend:
+    image: noobman23/snoc-frontend:latest
+    build:
+      context: ./snoc_platform/frontend
+      dockerfile: Dockerfile
+      args:
+        # Build-time API base URLs; empty values -> relative URLs resolved at runtime.
+        VITE_API_URL: ""
+        VITE_AGENT_URL: ""
+    container_name: snoc-frontend
+    ports:
+      # Host 13100 -> container 80 (dashboard).
+      - "13100:80"
+    depends_on:
+      - snoc-backend
+    networks:
+      - snoc-network
+    restart: unless-stopped
+
+networks:
+  # Single bridge network; services reach each other by service name.
+  snoc-network:
+    name: snoc-network
+    driver: bridge

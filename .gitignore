@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.db
+snoc_platform/backend/snoc_local.db
+*.pyc
+*.pyo
+
+# Logs
+logs/
+
+# Virtual environments
+venv/
+.venv/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+
+# Google OAuth
+token.json
+credentials.json
+
+# PostgreSQL data volumes
+pgdata/
+
+# Documents
+*.pdf
+
+# Audio
+*.m4a
+
+
+# skeyenote (scala/spark notes, not project infrastructure)
+skeyenote/
+
+# macOS
+.DS_Store
+
+# Alaa's local tests
+alaa_test/
+
+/node_modules

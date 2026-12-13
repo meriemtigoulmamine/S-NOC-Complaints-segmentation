@@ -1,0 +1,14 @@
+email,region,whitelisted
+animateur@djezzy.dz,Algiers,True
+tech.dz@djezzy.dz,Oran,True
+support@djezzy.dz,Constantine,True
+admin@djezzy.dz,Algiers,True
+manager@djezzy.dz,Setif,True
+operator@djezzy.dz,Oran,True
+unknown@spam.com,,False
+fake@mail.com,,False
+missouni23@gmail.com,ouest,True
+lamiakhedim8@gmail.com,centre,True
+mr_amira@esi.dz,centre,true
+meriemtgm@gmail.com,centre,True
+alaagnt01@gmail.com,Algiers,True

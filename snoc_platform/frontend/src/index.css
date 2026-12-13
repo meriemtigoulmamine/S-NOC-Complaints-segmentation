@@ -1,0 +1,191 @@
+/* Global stylesheet: Tailwind import, theme CSS variables (light + dark),
+ * base element styles, custom scrollbars, and shared animations. */
+@import "tailwindcss";
+
+/* Tailwind 4 variant so `dark:` utilities apply under the .dark class. */
+@variant dark (&:where(.dark, .dark *));
+
+/* Light theme palette - every component reads colors from these CSS variables
+ * instead of hardcoding them, so ThemeContext only toggles the .dark class. */
+:root {
+  font-family: 'Poppins', system-ui, sans-serif;
+  --bg: #F6F7FB;
+  --card: #FFFFFF;
+  --text: #333333;
+  --text-muted: #666666;
+  --border: #edf2f6;
+  --sidebar-bg: #C60000;
+  --sidebar-text: #E6E8F5;
+  --sidebar-active-bg: #F1ECE6;
+  --sidebar-active-text: #060923;
+  --topbar-bg: #FFFFFF;
+  --input-bg: #F5F5F5;
+  --title: #56483B;
+  --icon-bg: #F1ECE6;
+  --chart-1: #630100;
+  --chart-2: #B38F6F;
+  --chart-3: #AD9E89;
+  --chart-4: #C18D39;
+  --chart-5: #56483B;
+  --chart-6: #D0004B;
+  --color-failed: #D0004B;
+  --color-escalated: #C60000;
+  --badge-unlocked-bg: #DCFCE7;
+  --badge-unlocked-dot: #16A34A;
+  --badge-unlocked-text: #16A34A;
+  --badge-locked-bg: #FEE2E2;
+  --badge-locked-dot: #DC2626;
+  --badge-locked-text: #DC2626;
+  --badge-pending-bg: #FFFBEB;
+  --badge-pending-dot: #F59E0B;
+  --badge-pending-text: #D97706;
+  --toast-success-bg: #F0FDF4;
+  --toast-success-border: #86EFAC;
+  --toast-success-icon: #16A34A;
+  --toast-success-text: #166534;
+  --toast-error-bg: #FEF2F2;
+  --toast-error-border: #FECACA;
+  --toast-error-icon: #DC2626;
+  --toast-error-text: #991B1B;
+  --color-success: #00AC4F;
+  --color-danger: #FF383C;
+  --color-warning: #F59E0B;
+  --color-info: #2563EB;
+}
+
+/* Dark theme palette - overrides the same variables for night mode. */
+.dark {
+  --bg: #161314;
+  --card: #211D1E;
+  --text: #F5F2F1;
+  --text-muted: #A8A29E;
+  --text-disabled: #6B6564;
+  --border: #2E2A2B;
+  --sidebar-bg: #6b0000;
+  --sidebar-text: #d4b8b8;
+  --sidebar-active-bg: #8a1a1a;
+  --sidebar-active-text: #ffffff;
+  --topbar-bg: #211D1E;
+  --input-bg: #2A2627;
+  --title: #c4a88a;
+  --icon-bg: #2A2627;
+  --chart-1: #FF6B5E;
+  --chart-2: #F2B84B;
+  --chart-3: #4FB6A8;
+  --chart-4: #7FBF7F;
+  --chart-5: #7C93D6;
+  --chart-6: #C60000;
+  --color-failed: #C60000;
+  --color-escalated: #C60000;
+  --badge-unlocked-bg: #1a3a2a;
+  --badge-unlocked-dot: #3DD68C;
+  --badge-unlocked-text: #3DD68C;
+  --badge-locked-bg: #3a1a1a;
+  --badge-locked-dot: #FF5C5C;
+  --badge-locked-text: #FF5C5C;
+  --badge-pending-bg: #3a2a1a;
+  --badge-pending-dot: #F2B84B;
+  --badge-pending-text: #F2B84B;
+  --toast-success-bg: #1a3a2a;
+  --toast-success-border: #3DD68C;
+  --toast-success-icon: #3DD68C;
+  --toast-success-text: #7DE8B0;
+  --toast-error-bg: #3a1a1a;
+  --toast-error-border: #FF5C5C;
+  --toast-error-icon: #FF5C5C;
+  --toast-error-text: #FF9E9E;
+  --color-success: #3DD68C;
+  --color-danger: #FF5C5C;
+  --color-warning: #F2B84B;
+  --color-info: #5B9BD5;
+}
+
+/* Base element styles: full-height body with theme background/text. */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--bg);
+  font-family: 'Poppins', system-ui, sans-serif;
+  color: var(--text);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Scrollbar - Webkit (Chrome, Edge, Safari) */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.12);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+::-webkit-scrollbar-button {
+  display: none;
+}
+
+/* Sidebar always gets a light thumb (red bg in both modes) */
+aside::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+aside::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 0, 0, 0.12) transparent;
+}
+
+.dark * {
+  scrollbar-color: rgba(255, 255, 255, 0.15) transparent;
+}
+
+/* Shared animations: used by Toast (slide-up) and HourlyVolumeCard (fade-in). */
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
